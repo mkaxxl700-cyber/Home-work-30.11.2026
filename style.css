@@ -1,0 +1,509 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+}
+
+.m1 {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 80px;
+}
+
+.m2, .m11, .m21, .m28, .m57, .m86, .m109 {
+    width: 100%;
+    display: grid;
+}
+
+.m2 > div, .m11 > div, .m21 > div, .m28 > div, .m57 > div, .m86 > div, .m109 > div {
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.m2 {
+    background-color: #363636;
+    padding: 15px;
+    gap: 15px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 110px 45px 45px 110px;
+}
+
+.m3 {
+    background-color: #ea3e33;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+
+.m4 {
+    background-color: #26c2ce;
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+.m5 {
+    background-color: #d6b267;
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+.m6 {
+    background-color: #d6b267;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+.m7 {
+    background-color: #ffffff;
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+.m8 {
+    background-color: #ea3e33;
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 2;
+    grid-row-end: 5;
+}
+
+.m9 {
+    background-color: #ffffff;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+
+.m10 {
+    background-color: #ea3e33;
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+
+.m11 {
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 20px;
+    gap: 12px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 95px);
+}
+
+.m11 > div {
+    border-radius: 8px;
+    color: #000000;
+    font-size: 20px;
+}
+
+.m12 {
+    background-color: #f45b93;
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+.m13 {
+    background-color: #f24b6a;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+
+.m14 {
+    background-color: #ffde89;
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+.m15 {
+    background-color: #f24b6a;
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+
+.m16 {
+    background-color: #c25975;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+
+.m17 {
+    background-color: #82c4d4;
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 3;
+    grid-row-end: 4;
+}
+
+.m18 {
+    background-color: #f97339;
+    grid-column-start: 2;
+    grid-column-end: 5;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+
+.m19 {
+    background-color: #4f419e;
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-row-start: 5;
+    grid-row-end: 6;
+}
+
+.m20 {
+    background-color: #ffde89;
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 5;
+    grid-row-end: 6;
+}
+
+.m21 {
+    background-color: white;
+    padding: 15px;
+    gap: 12px;
+    grid-template-columns: 160px 1fr 1fr;
+    grid-template-rows: 90px 130px 130px 90px;
+}
+
+.m21 > div {
+    background-color: #2ce62c;
+    border: 2px solid #2b7a2b;
+    color: #111111;
+    font-size: 18px;
+}
+
+.m22 {
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+.m23 {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+.m24 {
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+
+.m25 {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+}
+
+.m26 {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 3;
+    grid-row-end: 4;
+}
+
+.m27 {
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+
+.m28 {
+    background-color: #ffffff;
+    padding: 15px;
+    gap: 8px;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(6, 50px);
+}
+
+.m28 > div {
+    background-color: #facc00;
+    color: #ffffff;
+    font-size: 20px;
+    font-family: Georgia, serif;
+}
+
+.m29 { grid-column-start: 1; grid-column-end: 13; }
+
+.m30 { grid-column-start: 1; grid-column-end: 7; }
+.m31 { grid-column-start: 7; grid-column-end: 13; }
+
+.m32 { grid-column-start: 1; grid-column-end: 5; }
+.m33 { grid-column-start: 5; grid-column-end: 9; }
+.m34 { grid-column-start: 9; grid-column-end: 13; }
+
+.m35 { grid-column-start: 1; grid-column-end: 4; }
+.m36 { grid-column-start: 4; grid-column-end: 7; }
+.m37 { grid-column-start: 7; grid-column-end: 10; }
+.m38 { grid-column-start: 10; grid-column-end: 13; }
+
+.m39 { grid-column-start: 1; grid-column-end: 3; }
+.m40 { grid-column-start: 3; grid-column-end: 5; }
+.m41 { grid-column-start: 5; grid-column-end: 7; }
+.m42 { grid-column-start: 7; grid-column-end: 9; }
+.m43 { grid-column-start: 9; grid-column-end: 11; }
+.m44 { grid-column-start: 11; grid-column-end: 13; }
+
+.m45 { grid-column-start: 1; grid-column-end: 2; }
+.m46 { grid-column-start: 2; grid-column-end: 3; }
+.m47 { grid-column-start: 3; grid-column-end: 4; }
+.m48 { grid-column-start: 4; grid-column-end: 5; }
+.m49 { grid-column-start: 5; grid-column-end: 6; }
+.m50 { grid-column-start: 6; grid-column-end: 7; }
+.m51 { grid-column-start: 7; grid-column-end: 8; }
+.m52 { grid-column-start: 8; grid-column-end: 9; }
+.m53 { grid-column-start: 9; grid-column-end: 10; }
+.m54 { grid-column-start: 10; grid-column-end: 11; }
+.m55 { grid-column-start: 11; grid-column-end: 12; }
+.m56 { grid-column-start: 12; grid-column-end: 13; }
+.m57 {
+    background-color: #ffffff;
+    padding: 15px;
+    gap: 8px;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(12, 26px);
+}
+
+.m57 > div {
+    background-color: #facc00;
+    color: #ffffff;
+    font-size: 13px;
+}
+
+.m58 { grid-column-start: 1; grid-column-end: 2; grid-row-start: 1; grid-row-end: 13; }
+
+.m59 { grid-column-start: 2; grid-column-end: 3; grid-row-start: 1; grid-row-end: 7; }
+.m60 { grid-column-start: 2; grid-column-end: 3; grid-row-start: 7; grid-row-end: 13; }
+
+.m61 { grid-column-start: 3; grid-column-end: 4; grid-row-start: 1; grid-row-end: 5; }
+.m62 { grid-column-start: 3; grid-column-end: 4; grid-row-start: 5; grid-row-end: 9; }
+.m63 { grid-column-start: 3; grid-column-end: 4; grid-row-start: 9; grid-row-end: 13; }
+
+.m64 { grid-column-start: 4; grid-column-end: 5; grid-row-start: 1; grid-row-end: 4; }
+.m65 { grid-column-start: 4; grid-column-end: 5; grid-row-start: 4; grid-row-end: 7; }
+.m66 { grid-column-start: 4; grid-column-end: 5; grid-row-start: 7; grid-row-end: 10; }
+.m67 { grid-column-start: 4; grid-column-end: 5; grid-row-start: 10; grid-row-end: 13; }
+
+.m68 { grid-column-start: 5; grid-column-end: 6; grid-row-start: 1; grid-row-end: 3; }
+.m69 { grid-column-start: 5; grid-column-end: 6; grid-row-start: 3; grid-row-end: 5; }
+.m70 { grid-column-start: 5; grid-column-end: 6; grid-row-start: 5; grid-row-end: 7; }
+.m71 { grid-column-start: 5; grid-column-end: 6; grid-row-start: 7; grid-row-end: 9; }
+.m72 { grid-column-start: 5; grid-column-end: 6; grid-row-start: 9; grid-row-end: 11; }
+.m73 { grid-column-start: 5; grid-column-end: 6; grid-row-start: 11; grid-row-end: 13; }
+
+.m74 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 1; grid-row-end: 2; }
+.m75 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 2; grid-row-end: 3; }
+.m76 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 3; grid-row-end: 4; }
+.m77 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 4; grid-row-end: 5; }
+.m78 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 5; grid-row-end: 6; }
+.m79 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 6; grid-row-end: 7; }
+.m80 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 7; grid-row-end: 8; }
+.m81 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 8; grid-row-end: 9; }
+.m82 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 9; grid-row-end: 10; }
+.m83 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 10; grid-row-end: 11; }
+.m84 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 11; grid-row-end: 12; }
+.m85 { grid-column-start: 6; grid-column-end: 7; grid-row-start: 12; grid-row-end: 13; }
+
+.m86 {
+    background-color: #ffffff;
+    padding: 15px;
+    gap: 8px;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(11, 28px);
+}
+
+.m86 > div {
+    background-color: #facc00;
+    color: #ffffff;
+    font-size: 13px;
+}
+
+.m87 { grid-column-start: 1; grid-column-end: 2; }
+.m88 { grid-column-start: 2; grid-column-end: 13; }
+
+.m89 { grid-column-start: 1; grid-column-end: 3; }
+.m90 { grid-column-start: 3; grid-column-end: 13; }
+
+.m91 { grid-column-start: 1; grid-column-end: 4; }
+.m92 { grid-column-start: 4; grid-column-end: 13; }
+
+.m93 { grid-column-start: 1; grid-column-end: 5; }
+.m94 { grid-column-start: 5; grid-column-end: 13; }
+
+.m95 { grid-column-start: 1; grid-column-end: 6; }
+.m96 { grid-column-start: 6; grid-column-end: 13; }
+
+.m97 { grid-column-start: 1; grid-column-end: 7; }
+.m98 { grid-column-start: 7; grid-column-end: 13; }
+
+.m99 { grid-column-start: 1; grid-column-end: 8; }
+.m100 { grid-column-start: 8; grid-column-end: 13; }
+
+.m101 { grid-column-start: 1; grid-column-end: 9; }
+.m102 { grid-column-start: 9; grid-column-end: 13; }
+
+.m103 { grid-column-start: 1; grid-column-end: 10; }
+.m104 { grid-column-start: 10; grid-column-end: 13; }
+
+.m105 { grid-column-start: 1; grid-column-end: 11; }
+.m106 { grid-column-start: 11; grid-column-end: 13; }
+
+.m107 { grid-column-start: 1; grid-column-end: 12; }
+.m108 { grid-column-start: 12; grid-column-end: 13; }
+
+.m109 {
+    background-color: #ffffff;
+    padding: 15px;
+    gap: 12px;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(4, 90px);
+}
+
+.m109 > div {
+    background-color: #633194;
+    border-radius: 6px;
+}
+
+.m110 {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+
+.m111 {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+.m112 {
+    grid-column-start: 3;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+.m113 {
+    grid-column-start: 5;
+    grid-column-end: 6;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+.m114 {
+    grid-column-start: 6;
+    grid-column-end: 7;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+
+.m115 {
+    grid-column-start: 2;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+
+.m116 {
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+.m117 {
+    grid-column-start: 5;
+    grid-column-end: 6;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+
+.m118 {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+}
+
+.m119 {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+
+.m120 {
+    grid-column-start: 5;
+    grid-column-end: 7;
+    grid-row-start: 3;
+    grid-row-end: 4;
+}
+
+.m121 {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+
+.m122 {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+
+.m123 {
+    grid-column-start: 4;
+    grid-column-end: 6;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+
+.m124 {
+    grid-column-start: 6;
+    grid-column-end: 7;
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
